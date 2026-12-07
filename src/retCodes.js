@@ -1,0 +1,18 @@
+'use strict';
+
+// Ret_Code values returned in every response body. 0 means success.
+module.exports = Object.freeze({
+  SUCCESS: 0,
+  INVALID_CREDENTIALS: 1001,
+  MISSING_TOKEN: 1002,
+  INVALID_TOKEN: 1003,
+  TOKEN_EXPIRED: 1004,
+  INVALID_PAYLOAD: 2001,
+  AI_NOT_CONFIGURED: 3001,
+  AI_SERVICE_ERROR: 3002,
+  AI_RATE_LIMITED: 3003,
+  AI_DECLINED: 3004,
+  AI_EMPTY_RESPONSE: 3005,
+  NOT_FOUND: 4004,
+  INTERNAL_ERROR: 9999,
+});

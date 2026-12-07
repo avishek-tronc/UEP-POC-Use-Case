@@ -1,0 +1,16 @@
+### API-1: Generate Bearer Token
+# @name login
+POST http://localhost:3000/api/auth/token
+Content-Type: application/json
+
+{
+  "username": "Admin",
+  "password": "Admin"
+}
+
+### API-2: Generate MSC Summary (uses the token from the request above)
+POST http://localhost:3000/api/msc/summary
+Content-Type: application/json
+Authorization: Bearer {{login.response.body.access_token}}
+
+< ./msc-summary-request.json
